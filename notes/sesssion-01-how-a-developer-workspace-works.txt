@@ -1,0 +1,26 @@
+
+What is a terminal?
+Terminal is an application that allows a user to communicate with operating system using text.
+
+What is a command?
+A command is a text entered in a terminal. Commands are like verbs where each command have a specific action that they perform.
+
+What is a folder path?
+Folder path is the location of a folder in the computer.
+
+Difference between files and folders
+Files are the ones that actually contain data. 
+Folders are containers that can have a file or folder within them.
+
+Absolute path vs relative path
+Absolute path is the complete path from the root of the filesystem.
+Relative path is the path of a file or folder relative to the current path.
+
+How projects are organized
+Projects are organized in a specific file/folder structures that helps in efficient development process.
+
+What is VS Code?
+VS Code is an Integrated Development Environment. It offers a developer with a file tree structure, a text editor, a terminal and other things. All to help the development process easier. 
+
+What is a code repository?
+A repository is a special type of folder, where every change within it are tracked by a version control software like git.
