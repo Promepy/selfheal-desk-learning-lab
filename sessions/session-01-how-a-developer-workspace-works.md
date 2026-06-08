@@ -53,13 +53,6 @@ NA
 
 ## Key Takeaways
 
-## Interview Explanation
-
-## LinkedIn Post
-
-## X Post / Thread
-
-## Next Session
 
 A terminal 💻 is essentially a text-based window into your computer's operating system. Instead of using a mouse to click icons, open windows, and navigate menus (which is called a Graphical User Interface, or GUI), you interact with the computer purely by typing.
 
@@ -74,3 +67,14 @@ A command ⌨️ is the specific instruction or "verb" you type into that termin
 📝 VS Code (Visual Studio Code): This is a specialized text editor for developers. It acts as your central command center where you can view your organized folder paths, type your Python scripts, and run your terminal all in one single window.
 
 📦 Code Repository: Often just called a "repo," this is a special kind of folder tracked by version control software (like Git). It acts like a time machine for your project, recording every change you make. If a new automation script breaks your project, your repository lets you easily undo the mistake.
+
+## Interview Explanation
+NA
+
+## LinkedIn Post
+- [Post]( https://www.linkedin.com/posts/gowthammuraharirao_learninginpublic-servicenow-python-share-7469820300034195458-iNFq)
+
+## X Post / Thread
+- [Post](https://x.com/promepy/status/2064054382451368201)
+
+## Next Session

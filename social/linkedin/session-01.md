@@ -18,7 +18,6 @@ Mini project built: Created Folder selfheal-learning
 Why it matters:
 The final project will have many moving parts. You need clean project organization before you build anything complex.
 
-GitHub:
-[repo/session link]
+GitHub: https://github.com/Promepy/selfheal-desk-learning-lab
 
 #LearningInPublic #ServiceNow #Python #Automation #ITSM #DevOps #PowerShell
